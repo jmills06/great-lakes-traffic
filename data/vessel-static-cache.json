@@ -484,7 +484,7 @@
     "type": 70,
     "length": 304,
     "beam": 32,
-    "destination": "SUPERIOR WISC",
+    "destination": "SUPERIOR WI",
     "callsign": "WDC6027"
   },
   "316015050": {
@@ -1188,7 +1188,7 @@
     "type": 70,
     "length": 309,
     "beam": 32,
-    "destination": "DULUTH",
+    "destination": "CLEVELAND",
     "callsign": "WYR4481"
   },
   "316055401": {
@@ -3844,7 +3844,7 @@
     "type": 70,
     "length": 190,
     "beam": 24,
-    "destination": "CA THU",
+    "destination": "CA ESCOUMINS",
     "callsign": "C6ZL5"
   },
   "368067780": {
@@ -5500,7 +5500,7 @@
     "type": 90,
     "length": 72,
     "beam": 15,
-    "destination": "USDLH",
+    "destination": "USWOH",
     "callsign": "WARL"
   },
   "246837000": {
