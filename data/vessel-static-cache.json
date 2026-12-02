@@ -188,7 +188,7 @@
     "type": 52,
     "length": 164,
     "beam": 23,
-    "destination": "HAMILTON",
+    "destination": "DETROIT SMC ROUGE",
     "callsign": "CZ9891"
   },
   "338888000": {
@@ -2020,7 +2020,7 @@
     "type": 70,
     "length": 228,
     "beam": 21,
-    "destination": "BURNS HABOR",
+    "destination": "PORT INLAND",
     "callsign": "WCF3012"
   },
   "366983440": {
@@ -2036,7 +2036,7 @@
     "type": 70,
     "length": 192,
     "beam": 21,
-    "destination": "FAIRPORT",
+    "destination": "GRAND HAVEN",
     "callsign": "WDE3569"
   },
   "369958000": {
@@ -5684,7 +5684,7 @@
     "type": 70,
     "length": 200,
     "beam": 24,
-    "destination": "USMKE",
+    "destination": "CA THU",
     "callsign": "C6CS3"
   },
   "368391030": {
