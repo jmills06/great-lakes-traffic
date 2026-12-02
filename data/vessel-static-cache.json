@@ -916,7 +916,7 @@
     "type": 52,
     "length": 22,
     "beam": 8,
-    "destination": "CA HAM",
+    "destination": "CA TOR",
     "callsign": "VC9004"
   },
   "316023341": {
@@ -5798,5 +5798,13 @@
     "beam": 24,
     "destination": "HAMILTON",
     "callsign": "V7A4959"
+  },
+  "538006471": {
+    "name": "FEDERAL COLUMBIA",
+    "type": 70,
+    "length": 200,
+    "beam": 23,
+    "destination": "CA HAM",
+    "callsign": "V7NK5"
   }
 }
