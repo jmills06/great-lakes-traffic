@@ -3996,7 +3996,7 @@
     "type": 70,
     "length": 124,
     "beam": 17,
-    "destination": "CA MTR",
+    "destination": "CA HAM",
     "callsign": "2FVR9"
   },
   "255915984": {
@@ -4124,7 +4124,7 @@
     "type": 70,
     "length": 193,
     "beam": 22,
-    "destination": "GODERICH",
+    "destination": "TBAY",
     "callsign": "VYA2010"
   },
   "367709820": {
