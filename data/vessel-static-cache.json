@@ -1484,7 +1484,7 @@
     "type": 70,
     "length": 306,
     "beam": 32,
-    "destination": "SUPERIOR",
+    "destination": "SUPERIOR,WI",
     "callsign": "WCX2417"
   },
   "316014170": {
@@ -5806,5 +5806,21 @@
     "beam": 23,
     "destination": "CA HAM",
     "callsign": "V7NK5"
+  },
+  "245299000": {
+    "name": "ATLANTICBORG",
+    "type": 79,
+    "length": 143,
+    "beam": 22,
+    "destination": "CAHAM",
+    "callsign": "PCEC"
+  },
+  "244810617": {
+    "name": "REGGEBORG",
+    "type": 70,
+    "length": 170,
+    "beam": 20,
+    "destination": "USMKE",
+    "callsign": "PCYE"
   }
 }
