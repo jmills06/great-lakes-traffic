@@ -268,7 +268,7 @@
     "type": 52,
     "length": 33,
     "beam": 10,
-    "destination": "SEARSPORT ME",
+    "destination": "DULUTH",
     "callsign": "WDL5580"
   },
   "367073840": {
@@ -1564,7 +1564,7 @@
     "type": 70,
     "length": 223,
     "beam": 23,
-    "destination": "CLARKSON",
+    "destination": "COLBORNE",
     "callsign": "VDWB"
   },
   "367599370": {
@@ -2780,7 +2780,7 @@
     "type": 99,
     "length": 20,
     "beam": 5,
-    "destination": "TORONTO",
+    "destination": "CLARKSON",
     "callsign": "CFN4588"
   },
   "229656000": {
@@ -4380,7 +4380,7 @@
     "type": 70,
     "length": 200,
     "beam": 23,
-    "destination": "CA MTR",
+    "destination": "CAGOH",
     "callsign": "V7A2165"
   },
   "369990403": {
@@ -4652,7 +4652,7 @@
     "type": 70,
     "length": 199,
     "beam": 24,
-    "destination": "CASSM",
+    "destination": "CAMTR",
     "callsign": "V7A2319"
   },
   "316034372": {
@@ -5796,7 +5796,7 @@
     "type": 80,
     "length": 146,
     "beam": 24,
-    "destination": "HAMILTON",
+    "destination": "PORT WELLER",
     "callsign": "V7A4959"
   },
   "538006471": {
