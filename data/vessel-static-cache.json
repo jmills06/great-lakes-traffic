@@ -676,7 +676,7 @@
     "type": 70,
     "length": 198,
     "beam": 24,
-    "destination": "THUNDER BAY",
+    "destination": "HAMILTON",
     "callsign": "VABC"
   },
   "316045069": {
@@ -1396,7 +1396,7 @@
     "type": 70,
     "length": 225,
     "beam": 24,
-    "destination": "QUEBEC CITY 29",
+    "destination": "QUEBEC CITY",
     "callsign": "VBCD"
   },
   "367688370": {
@@ -5684,7 +5684,7 @@
     "type": 70,
     "length": 200,
     "beam": 24,
-    "destination": "CA THU",
+    "destination": "CAMTR",
     "callsign": "C6CS3"
   },
   "368391030": {
