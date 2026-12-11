@@ -1380,7 +1380,7 @@
     "type": 52,
     "length": 26,
     "beam": 9,
-    "destination": "HAMILTON",
+    "destination": "HAM",
     "callsign": ""
   },
   "367121040": {
@@ -2188,7 +2188,7 @@
     "type": 70,
     "length": 225,
     "beam": 24,
-    "destination": "HAMILTON",
+    "destination": "WINDSOR",
     "callsign": "VCJW"
   },
   "338021074": {
@@ -3812,7 +3812,7 @@
     "type": 70,
     "length": 200,
     "beam": 24,
-    "destination": "USDLH",
+    "destination": "USDTT",
     "callsign": "CQ2708"
   },
   "255917284": {
