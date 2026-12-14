@@ -1628,7 +1628,7 @@
     "type": 70,
     "length": 234,
     "beam": 22,
-    "destination": "SILVERBAY",
+    "destination": "MARQUETTE",
     "callsign": "WDH7557"
   },
   "368417090": {
@@ -1644,7 +1644,7 @@
     "type": 0,
     "length": 150,
     "beam": 23,
-    "destination": "CA0AK",
+    "destination": "CA SNI",
     "callsign": "CFA2990"
   },
   "369990307": {
@@ -1769,10 +1769,10 @@
   },
   "368856000": {
     "name": "CG SPAR",
-    "type": 99,
+    "type": 90,
     "length": 68,
     "beam": 14,
-    "destination": "DULUTH",
+    "destination": "LAKE HURON CUT",
     "callsign": "NJAR"
   },
   "538006434": {
