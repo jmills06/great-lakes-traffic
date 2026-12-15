@@ -3956,7 +3956,7 @@
     "type": 70,
     "length": 200,
     "beam": 24,
-    "destination": "CAMTR",
+    "destination": "CATHU",
     "callsign": "V7A7271"
   },
   "316006713": {
@@ -5838,5 +5838,13 @@
     "beam": 6,
     "destination": "TORONTO",
     "callsign": "NA"
+  },
+  "316009113": {
+    "name": "NORTHUMBERLAND",
+    "type": 60,
+    "length": 130,
+    "beam": 20,
+    "destination": "HAMILTON, ON",
+    "callsign": "CFA4610"
   }
 }
