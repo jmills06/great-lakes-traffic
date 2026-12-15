@@ -700,7 +700,7 @@
     "type": 80,
     "length": 144,
     "beam": 23,
-    "destination": "CA HAM",
+    "destination": "CA SNI",
     "callsign": "CQ2445"
   },
   "367350620": {
@@ -948,7 +948,7 @@
     "type": 70,
     "length": 38,
     "beam": 13,
-    "destination": "CALCITE",
+    "destination": "SUPERIOR",
     "callsign": "WDG2047"
   },
   "316004579": {
@@ -5204,7 +5204,7 @@
     "type": 99,
     "length": 29,
     "beam": 7,
-    "destination": "COAST GUARD MOORING",
+    "destination": "MOORED SECTOR NGL",
     "callsign": "NADT"
   },
   "538006783": {
@@ -5830,5 +5830,13 @@
     "beam": 6,
     "destination": "STURGEON BAY",
     "callsign": "WTM3910"
+  },
+  "316061798": {
+    "name": "LADY OF THE QUAYS",
+    "type": 69,
+    "length": 50,
+    "beam": 6,
+    "destination": "TORONTO",
+    "callsign": "NA"
   }
 }
