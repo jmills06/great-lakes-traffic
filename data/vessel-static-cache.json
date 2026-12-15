@@ -1860,7 +1860,7 @@
     "type": 70,
     "length": 305,
     "beam": 32,
-    "destination": "TOLEDO CH 74",
+    "destination": "SUPERIOR CH 74",
     "callsign": "WXU3434"
   },
   "244060083": {
@@ -5846,5 +5846,13 @@
     "beam": 20,
     "destination": "HAMILTON, ON",
     "callsign": "CFA4610"
+  },
+  "316033266": {
+    "name": "PAUL  A. DESGAGNES",
+    "type": 80,
+    "length": 135,
+    "beam": 24,
+    "destination": "PORT WELLER ANC",
+    "callsign": "CFCH"
   }
 }
