@@ -1900,7 +1900,7 @@
     "type": 70,
     "length": 305,
     "beam": 32,
-    "destination": "SUPERIOR",
+    "destination": "GARY",
     "callsign": "WYP8657"
   },
   "316048758": {
@@ -5854,5 +5854,21 @@
     "beam": 24,
     "destination": "PORT WELLER ANC",
     "callsign": "CFCH"
+  },
+  "249740000": {
+    "name": "LUDOGORETS",
+    "type": 70,
+    "length": 190,
+    "beam": 24,
+    "destination": "CA HAM",
+    "callsign": "9HA4362"
+  },
+  "366972540": {
+    "name": "ERIKA.KOBASIC",
+    "type": 52,
+    "length": 34,
+    "beam": 9,
+    "destination": "SB",
+    "callsign": "WCO3652"
   }
 }
