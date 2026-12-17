@@ -1876,7 +1876,7 @@
     "type": 52,
     "length": 152,
     "beam": 23,
-    "destination": "DETROIT",
+    "destination": "TOLEDO",
     "callsign": "WDK3153"
   },
   "367148850": {
@@ -3692,7 +3692,7 @@
     "type": 70,
     "length": 200,
     "beam": 24,
-    "destination": "USBNB",
+    "destination": "CAMTR",
     "callsign": "CQ2753"
   },
   "256251000": {
