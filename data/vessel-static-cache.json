@@ -3956,7 +3956,7 @@
     "type": 70,
     "length": 200,
     "beam": 24,
-    "destination": "CATHU",
+    "destination": "CAMTR",
     "callsign": "V7A7271"
   },
   "316006713": {
@@ -5870,5 +5870,13 @@
     "beam": 9,
     "destination": "SB",
     "callsign": "WCO3652"
+  },
+  "305046000": {
+    "name": "UNISUN",
+    "type": 70,
+    "length": 132,
+    "beam": 16,
+    "destination": "CA HAM",
+    "callsign": "V2HP3"
   }
 }
