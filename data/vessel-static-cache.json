@@ -180,7 +180,7 @@
     "type": 70,
     "length": 222,
     "beam": 24,
-    "destination": "CLARKSON",
+    "destination": "HAMILTON",
     "callsign": "VGWM"
   },
   "316002063": {
@@ -2804,7 +2804,7 @@
     "type": 70,
     "length": 179,
     "beam": 23,
-    "destination": "CAWIN",
+    "destination": "CATHU",
     "callsign": "VDAN"
   },
   "338465871": {
