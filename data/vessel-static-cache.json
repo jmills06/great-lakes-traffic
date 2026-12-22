@@ -636,7 +636,7 @@
     "type": 70,
     "length": 226,
     "beam": 24,
-    "destination": "THUNDERBAY",
+    "destination": "TORONTO",
     "callsign": "CFK5152"
   },
   "316040355": {
@@ -1500,7 +1500,7 @@
     "type": 52,
     "length": 262,
     "beam": 24,
-    "destination": "CALCITE",
+    "destination": "BURNS HARBOR",
     "callsign": "WDH8351"
   },
   "367634750": {
@@ -4380,7 +4380,7 @@
     "type": 70,
     "length": 200,
     "beam": 23,
-    "destination": "CAGOH",
+    "destination": "CASYQ",
     "callsign": "V7A2165"
   },
   "369990403": {
