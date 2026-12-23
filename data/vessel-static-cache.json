@@ -5878,5 +5878,13 @@
     "beam": 16,
     "destination": "CA HAM",
     "callsign": "V2HP3"
+  },
+  "368926556": {
+    "name": "SEAWAY GUARDIAN",
+    "type": 52,
+    "length": 36,
+    "beam": 14,
+    "destination": "OGDENSBURG,NY",
+    "callsign": "WDO2000"
   }
 }
