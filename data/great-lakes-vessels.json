@@ -1,89 +1,33 @@
 {
-  "updated": "2026-12-23T01:46:37Z",
+  "updated": "2026-12-23T02:46:56Z",
   "vessels": [
     {
-      "mmsi": 366904950,
-      "name": "LEE A. TREGURTHA",
+      "mmsi": 367121040,
+      "name": "AMERICAN COURAGE",
       "type": 70,
-      "lat": 46.02704,
-      "lon": -83.86751,
-      "sog": 4.7,
-      "cog": 214,
-      "heading": 208,
-      "length": 252,
-      "beam": 23,
-      "destination": "INDIANA HARBOR",
-      "lastReport": "2026-12-23T01:45:44Z"
-    },
-    {
-      "mmsi": 316013980,
-      "name": "RADCLIFFE R LATIMER",
-      "type": 70,
-      "lat": 48.20994,
-      "lon": -88.37758,
-      "sog": 12.4,
-      "cog": 131,
-      "heading": 131,
-      "length": 225,
-      "beam": 24,
-      "destination": "QUEBEC CITY",
-      "lastReport": "2026-12-23T01:45:31Z"
-    },
-    {
-      "mmsi": 316001836,
-      "name": "CSL TADOUSSAC",
-      "type": 70,
-      "lat": 42.28292,
-      "lon": -83.13636,
+      "lat": 41.49723,
+      "lon": -81.72213,
       "sog": 0,
-      "cog": 259,
-      "heading": 144,
-      "length": 223,
-      "beam": 23,
-      "destination": "DETROIT CH 67",
-      "lastReport": "2026-12-23T01:46:27Z"
-    },
-    {
-      "mmsi": 316015050,
-      "name": "ALGOTERRA",
-      "type": 89,
-      "lat": 43.94654,
-      "lon": -76.52368,
-      "sog": 12.9,
-      "cog": 37,
-      "heading": 37,
-      "length": 144,
-      "beam": 23,
-      "destination": "SARNIA",
-      "lastReport": "2026-12-23T01:46:29Z"
-    },
-    {
-      "mmsi": 316040257,
-      "name": "HINCH SPIRIT",
-      "type": 89,
-      "lat": 43.49372,
-      "lon": -79.60298,
-      "sog": 0,
-      "cog": 336,
-      "heading": 159,
-      "length": 137,
-      "beam": 20,
-      "destination": "CAMTR",
-      "lastReport": "2026-12-23T01:45:24Z"
+      "cog": 53,
+      "heading": 57,
+      "length": 194,
+      "beam": 21,
+      "destination": "CLEVELAND",
+      "lastReport": "2026-12-23T02:46:02Z"
     },
     {
       "mmsi": 316041965,
       "name": "TAMARACK",
       "type": 70,
-      "lat": 41.49735,
-      "lon": -81.70888,
+      "lat": 41.49733,
+      "lon": -81.70886,
       "sog": 0,
       "cog": 120,
       "heading": 106,
       "length": 123,
       "beam": 23,
       "destination": "TORONTO,ON",
-      "lastReport": "2026-12-23T01:46:30Z"
+      "lastReport": "2026-12-23T02:46:29Z"
     }
   ]
 }
